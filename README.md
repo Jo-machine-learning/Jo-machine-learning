@@ -52,11 +52,6 @@ I build AI-powered products end to end, from models and APIs to web dashboards a
 
 <img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" /> <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" /> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" /> <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" /> <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
 
-## Explore my work
-
-- [Time Tracker](https://github.com/Jo-machine-learning/time-tracker) — web and mobile attendance and shift management.
-- [Jo-visi](https://github.com/Jo-machine-learning/Jo-visi) — JavaScript project.
-
 <div align="center">
   <img width="100%" alt="Decorative blue and teal wave" src="https://capsule-render.vercel.app/api?type=waving&color=0:14b8a6,50:30558c,100:16213e&height=100&section=footer" />
 </div>
