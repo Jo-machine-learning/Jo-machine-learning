@@ -9,8 +9,7 @@
 
 I build AI-powered products end to end, from models and APIs to web dashboards and Android apps. My work includes bilingual assistants, computer vision, retrieval-augmented generation and on-device inference.
 
-- Delivered a bilingual restaurant ordering platform across **13 branches**.
-- Built **six Android apps** for Google Play.
+- Built ** Android apps** for Google Play.
 - B.Sc. in Artificial Intelligence, Egyptian Russian University, 2026.
 
 ## Featured projects
