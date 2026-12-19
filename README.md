@@ -7,35 +7,11 @@
 
 ## About me
 
-I build AI-powered products end to end, from models and APIs to web dashboards and Android apps. My work includes bilingual assistants, computer vision, retrieval-augmented generation and on-device inference.
+I'm an AI Engineer and Full-Stack Developer building AI-powered products across web, mobile and backend systems. I work with LLMs, computer vision, retrieval-augmented generation and on-device inference.
 
-- Built ** Android apps** for Google Play.
+- Built and deployed AI-powered applications for real-world business workflows.
+- Built Android apps for Google Play.
 - B.Sc. in Artificial Intelligence, Egyptian Russian University, 2026.
-
-## Featured projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<img alt="VisionSafe360" src="https://img.shields.io/badge/01%20%7C%20VisionSafe360-Computer%20Vision-0D9488?style=for-the-badge&logo=opencv&logoColor=white" />
-<p>Workplace safety platform for PPE, fall and proximity monitoring. YOLO, FastAPI, React and Flutter.</p>
-</td>
-<td width="50%" valign="top">
-<img alt="Ragit AI" src="https://img.shields.io/badge/02%20%7C%20Ragit%20AI-Bilingual%20RAG-7C3AED?style=for-the-badge&logo=chainlink&logoColor=white" />
-<p>Bilingual question answering across PDFs, video transcripts and sheets, with source citations. LangChain and FastAPI.</p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://play.google.com/store/apps/details?id=com.jaw.fandoai"><img alt="FandO AI on Google Play" src="https://img.shields.io/badge/03%20%7C%20FandO%20AI-On%20Device-2563EB?style=for-the-badge&logo=android&logoColor=white" /></a>
-<p>Personal finance assistant with bilingual chat and voice input. Kotlin and Jetpack Compose.</p>
-</td>
-<td width="50%" valign="top">
-<a href="https://play.google.com/store/apps/details?id=com.jaw.cairometro"><img alt="Cairo Metro on Google Play" src="https://img.shields.io/badge/04%20%7C%20Cairo%20Metro-Flutter-D97706?style=for-the-badge&logo=flutter&logoColor=white" /></a>
-<p>Metro route planning, live location and arrival alerts. Built with Flutter and Dart.</p>
-</td>
-</tr>
-</table>
 
 ## Technology stack
 
